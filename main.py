@@ -1,5 +1,10 @@
 import os
 
+# The humour hinges on authority flipping into embarrassment:
+# the scheduler is the one person who cannot blame a bad shift.
+# Counting each repeated promise and naming the cash handed over
+# makes the excuse feel like a receipt rather than a vague sorry.
+# Ending on his job title reframes every earlier detail as self-inflicted.
 LINE = "LateAgain — the roster app that apologises for you: Pak Dedi, I told Rani 'five minutes' 9 times at 6:40, paid 50k, and I write the roster. Download free."
 
 

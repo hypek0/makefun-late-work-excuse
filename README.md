@@ -8,4 +8,7 @@ LateAgain is the app for the person who writes the roster, sets everyone else's 
 
 The joke lands in the reversal: after nine "five minutes" at 6:40 and 50k paid for the trouble, the latecomer finally confesses he is the roster-writer who set everyone else's start time.
 
+Its likeliest fans are shift leads, cafe openers, and team captains whose phones already buzz before dawn.
+They would tap install for the small mercy of sounding composed while still stuck in traffic, half-dressed, or hunting for keys.
+
 Run with `python3 main.py` to write the entry line to `entry.txt` in `MAKEFUN_OUTPUT_DIR` (or `/output`).
